@@ -86,6 +86,7 @@
     "wondercam.LED_STATE.ON|block":"打开",
     "wondercam.LED_STATE.OFF|block":"关闭",
 
+    "wondercam.tryInit|block":"在 20 次尝试内初始化 WonderCam 地址|$dev_addr|是否成功",
     "wondercam.wondercam_init|block":"初始化WonderCam 地址|$dev_addr|",
     "wondercam.CurrentFunc|block":"正在运行的功能",
     "wondercam.CurrentFuncIs|block":"正在运行的功能是|$func|?",
