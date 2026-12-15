@@ -183,7 +183,7 @@ namespace wondercam {
         //% block="0x44"
         x44 = 0x44,
         //% block="0x51"
-        x51 = 0x51,
+        x51 = 0x45,
         //% block="0x52"
         x52 = 0x52,
         //% block="0x53"
@@ -229,25 +229,6 @@ namespace wondercam {
             basic.showString("E")
         }
         basic.clearScreen()
-    }
-
-    /**
-     * Try to initialize without blocking the caller indefinitely.
-     * Use this in a condition; only read results on success.
-     */
-    //% weight=179
-    //% block="Initialize WonderCam at |$dev_addr| within 20 attempts"
-    export function tryInit(dev_addr = DEV_ADDR.x32): boolean {
-        WONDERCAM_I2C_ADDR = dev_addr
-        Current = Functions.NoFunction
-        for (let attempt = 0; attempt < 20; attempt++) {
-            if (i2creadnum(0) == 'v'.charCodeAt(0)) {
-                basic.clearScreen()
-                return true
-            }
-            if (attempt < 19) basic.pause(100)
-        }
-        return false
     }
 
     /**
